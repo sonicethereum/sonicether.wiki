@@ -435,6 +435,7 @@ SonicEther API may be implemented for other platforms. In this respect, the desi
 and platform-agnostic.
 
 *Q.​ ​ ​Aren’t​ ​human​ ​security​ ​audits​ ​and​ ​code​ ​reviews​ ​the​ ​state-of-the-art?*
+
 To begin, let’s first acknowledge an unfortunate truth: software developers write buggy software
 and, by and large, cannot be trusted to “get it right.” While seemingly a harsh critique, writing
 correct, bug-free software is very difficult. (Every seasoned developer eventually comes around
@@ -458,6 +459,7 @@ take advantage of the years of research that have developed these sophisticated 
 
 *Q. Can I really trust a computer to find vulnerabilities better than a human can on
 his​ ​own?*
+
 While it is true that unit testing and code reviews go a long ways towards improving the quality
 of software, it has been shown that techniques based on formal methods are better at finding the
 most subtle and critical bugs that evade human inspection. This is true, in large part, because of
@@ -476,6 +478,7 @@ found by independent verifiers (white hat hackers).
 
 *Q. Why tokenize security audits? Instead, why not form a security consulting*
 company?
+
 One could argue that it is not necessary to build a decentralized security platform. Why not
 simply have a developer run checks and verify security properties on his own? Or, better yet,
 why not hire a trusted consultant whose credentials inspire confidence and whose reputation is
@@ -506,7 +509,8 @@ really only possible by putting our security library on the blockchain and payin
 independent verifiers with new tokens.
 
 
-*Q.​ ​Why​ ​not​ ​use​ ​similar​ ​tool​ ​for​ ​formal​ ​verification​ ​instead?*
+*Q.​ ​Why​ ​not​ ​use​ ​'Why3' or similar​ ​tool​ ​for​ ​formal​ ​verification​ ​instead?*
+
 Existing projects such as Why3 are too inaccessible for the typical smart contract developer to
 use. A similar argument can be made about the adoption of alternative programming paradigms,
 such as functional programming (OCaml, Haskell, Clojure), where there ends up being a lot of
