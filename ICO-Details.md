@@ -8,6 +8,7 @@ Send to the following Ethereum Address:
 
 **0xcE6794737c640f988321D7b00d53Cd9E31cD5E3A**
 
+The ICO runs from 19th of October until 25th of October 1 PM GMT time.
 
 
 ### 0.0002 XSE
