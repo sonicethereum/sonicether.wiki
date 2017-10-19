@@ -6,7 +6,7 @@ Send to the following Ethereum Address:
 
 ### Ethereum
 
-** 0xcE6794737c640f988321D7b00d53Cd9E31cD5E3A**
+**0xcE6794737c640f988321D7b00d53Cd9E31cD5E3A**
 
 
 
