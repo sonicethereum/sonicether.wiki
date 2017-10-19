@@ -506,7 +506,7 @@ really only possible by putting our security library on the blockchain and payin
 independent verifiers with new tokens.
 
 
-*Q.​ ​Why​ ​not​ ​use​ ​Why3​ ​or​ ​similar​ ​tool​ ​for​ ​formal​ ​verification​ ​instead?*
+*Q.​ ​Why​ ​not​ ​use​ ​similar​ ​tool​ ​for​ ​formal​ ​verification​ ​instead?*
 Existing projects such as Why3 are too inaccessible for the typical smart contract developer to
 use. A similar argument can be made about the adoption of alternative programming paradigms,
 such as functional programming (OCaml, Haskell, Clojure), where there ends up being a lot of
